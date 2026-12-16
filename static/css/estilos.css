@@ -1,0 +1,564 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;600;800;900&display=swap');
+
+:root {
+    --obsidiana: #121316;
+    --pizarra: #1B1D22;
+    --carmin: #D91E18;
+    --carmin-brillante: #FF2A24;
+    --carmin-oscuro: #7A1111;
+    --carbon: #0B0C0E;
+    --borde: #32363F;
+    --texto-principal: #F5F5F7;
+    --texto-secundario: #C2C6CE;
+    --blanco: #FFFFFF;
+
+    --bs-body-bg: #121316;
+    --bs-body-color: #C2C6CE;
+    --bs-dark: #0B0C0E;
+    --bs-primary: #D91E18;
+    --bs-danger: #D91E18;
+    --bs-success: #D91E18;
+    --bs-info: #C2C6CE;
+}
+
+* {
+    border-radius: 0 !important;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    background: #121316;
+    color: #C2C6CE;
+    font-family: 'Inter', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand,
+.display-3,
+.display-8,
+.card-title {
+    color: #F5F5F7 !important;
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+p,
+.lead,
+.card-footer,
+.form-text,
+.helptext,
+.small,
+.text-muted,
+.text-info,
+.text-success {
+    color: #C2C6CE !important;
+}
+
+code,
+kbd,
+.price,
+.piano-id,
+label,
+.navbar .nav-link,
+.btn,
+input,
+select,
+textarea,
+.table,
+.card-footer {
+    font-family: 'IBM Plex Mono', monospace;
+}
+
+strong,
+a {
+    color: #F5F5F7;
+}
+
+a:hover,
+a:focus {
+    color: #FF2A24;
+}
+
+.navbar {
+    min-height: 76px;
+    background: #0B0C0E !important;
+    border-bottom: 2px solid #D91E18;
+    box-shadow: none;
+}
+
+.navbar .container-fluid {
+    max-width: 1320px;
+}
+
+.navbar-brand {
+    position: relative;
+    padding-left: 18px;
+    color: #F5F5F7 !important;
+    font-size: 1.05rem;
+}
+
+.navbar-brand::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 6px;
+    height: 38px;
+    background: #D91E18;
+    transform: translateY(-50%);
+}
+
+.navbar .nav-link {
+    margin-left: 4px;
+    padding: 10px 12px !important;
+    border: 1px solid transparent;
+    color: #F5F5F7 !important;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: 0.15s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    border-color: #FF2A24;
+    background: #D91E18;
+    color: #FFFFFF !important;
+}
+
+.navbar-toggler {
+    border: 1px solid #32363F;
+    color: #F5F5F7;
+}
+
+body > .container,
+main.container {
+    max-width: 1320px;
+}
+
+.card,
+.container .border,
+.bg-white,
+.bg-light,
+.container.mt-5,
+.alert {
+    background: #1B1D22 !important;
+    border: 1px solid #32363F !important;
+    box-shadow: none !important;
+    color: #C2C6CE;
+}
+
+.card,
+.bg-light,
+.container.mt-5 {
+    padding: 24px;
+}
+
+.card {
+    margin-bottom: 24px;
+}
+
+.card-header,
+.card-footer {
+    background: transparent;
+}
+
+.card-header {
+    border: 0;
+    border-bottom: 1px solid #32363F;
+}
+
+.card-footer {
+    border: 0;
+    border-top: 1px solid #32363F;
+}
+
+.formulario-tienda,
+.container.mt-5,
+.card {
+    border-left: 4px solid #D91E18 !important;
+}
+
+.btn {
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #F5F5F7;
+    background: #1B1D22;
+    color: #FFFFFF;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: none;
+    transition: 0.15s ease;
+}
+
+.btn-primary,
+.btn-success,
+.btn-danger {
+    border: 1px solid #D91E18;
+    background: #D91E18;
+    color: #FFFFFF;
+}
+
+.btn-secondary,
+.btn-info,
+.btn-outline-primary,
+.btn-outline-danger,
+.btn-outline-light {
+    border: 1px solid #F5F5F7;
+    background: #1B1D22;
+    color: #FFFFFF;
+}
+
+.btn:hover,
+.btn:focus,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-success:hover,
+.btn-success:focus,
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-info:hover,
+.btn-info:focus {
+    border-color: #FF2A24;
+    background: #FF2A24 !important;
+    color: #FFFFFF !important;
+    box-shadow: none;
+}
+
+input,
+select,
+textarea,
+.form-control,
+.form-select {
+    min-height: 44px;
+    background: #121316 !important;
+    border: 1px solid #32363F !important;
+    color: #F5F5F7 !important;
+    box-shadow: none !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #C2C6CE;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus,
+.form-select:focus {
+    border-color: #D91E18 !important;
+    outline: 0;
+    box-shadow: 0 0 0 1px #D91E18 !important;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #F5F5F7;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+form p {
+    margin-bottom: 18px;
+}
+
+.formulario-tienda form,
+.container.mt-5 form,
+.card form {
+    max-width: 760px;
+}
+
+.errorlist,
+.alert-danger {
+    border-left: 4px solid #FF2A24;
+    color: #FFFFFF !important;
+}
+
+.table-responsive {
+    border: 1px solid #32363F;
+}
+
+.table,
+.table-primary,
+.table-striped,
+.table-hover,
+.table-borderless,
+.table-dark {
+    --bs-table-bg: #1B1D22;
+    --bs-table-accent-bg: #1B1D22;
+    --bs-table-striped-bg: #121316;
+    --bs-table-hover-bg: #32363F;
+    --bs-table-color: #F5F5F7;
+    background: #1B1D22;
+    color: #F5F5F7;
+}
+
+.table thead th,
+.table-dark,
+.table-dark th,
+.table tbody tr.table-primary {
+    background: #121316 !important;
+    color: #F5F5F7 !important;
+}
+
+.table thead th {
+    border: 1px solid #32363F;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.table td {
+    border-color: #32363F;
+    vertical-align: middle;
+}
+
+.table img,
+.piano-image {
+    width: 180px;
+    height: 210px;
+    border: 1px solid #32363F;
+    object-fit: cover;
+    filter: contrast(1.18) saturate(0.65);
+    transition: 0.15s ease;
+}
+
+.table img:hover,
+.piano-card:hover .piano-image {
+    filter: contrast(1.05) saturate(1);
+}
+
+.piano-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.piano-card {
+    position: relative;
+    border: 1px solid #32363F;
+    background: #1B1D22;
+    overflow: hidden;
+    transition: 0.15s ease;
+}
+
+.piano-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 0;
+    height: 4px;
+    background: #D91E18;
+    transition: 0.15s ease;
+}
+
+.piano-card:hover {
+    border-color: #FF2A24;
+}
+
+.piano-card:hover::before {
+    width: 100%;
+}
+
+.piano-card .piano-image {
+    width: 100%;
+    height: 230px;
+    border: 0;
+    border-bottom: 1px solid #32363F;
+}
+
+.piano-card-body {
+    padding: 18px;
+}
+
+.piano-id,
+.piano-brand,
+.piano-price {
+    font-family: 'IBM Plex Mono', monospace;
+}
+
+.piano-id {
+    color: #C2C6CE;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+}
+
+.piano-brand {
+    color: #F5F5F7;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.piano-price {
+    color: #FFFFFF;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.piano-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.piano-actions form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.piano-actions input[type='number'] {
+    width: 72px;
+}
+
+.hero-tienda {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #32363F;
+    border-left: 4px solid #D91E18;
+    background:
+        linear-gradient(120deg, rgba(217, 30, 24, 0.12), transparent 38%),
+        #1B1D22 !important;
+}
+
+.auth-shell,
+.success-shell {
+    max-width: 760px;
+    margin: 48px auto;
+}
+
+.auth-shell {
+    max-width: 620px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #32363F;
+    opacity: 1;
+}
+
+/* Sobrescritura final: mantiene la paleta oscura aunque Bootstrap cargue antes. */
+html,
+body,
+body.bg-dark,
+main,
+main.container {
+    background-color: #121316 !important;
+    color: #F5F5F7 !important;
+}
+
+body .navbar.navbar-expand-lg,
+body nav.navbar {
+    background: #0B0C0E !important;
+    border-bottom: 2px solid #D91E18 !important;
+}
+
+body .navbar a,
+body .navbar .navbar-brand,
+body .navbar .nav-link,
+body .navbar .user-label {
+    color: #F5F5F7 !important;
+}
+
+body .navbar .nav-link:hover,
+body .navbar .nav-link:focus,
+body .navbar a:hover,
+body .navbar a:focus {
+    background: #FF2A24 !important;
+    border-color: #FF2A24 !important;
+    color: #FFFFFF !important;
+}
+
+body .card,
+body .container .card,
+body .container.mt-5,
+body .hero-tienda,
+body .formulario-tienda,
+body .auth-shell,
+body .success-shell {
+    background: #1B1D22 !important;
+    border: 1px solid #32363F !important;
+    color: #C2C6CE !important;
+}
+
+body .card-header,
+body .card-footer {
+    background: #1B1D22 !important;
+    color: #C2C6CE !important;
+}
+
+body .btn,
+body .btn-primary,
+body .btn-danger,
+body .btn-success,
+body a.btn {
+    border-radius: 0 !important;
+    border: 1px solid #D91E18 !important;
+    background: #D91E18 !important;
+    color: #FFFFFF !important;
+}
+
+body .btn:hover,
+body .btn:focus,
+body .btn-primary:hover,
+body .btn-primary:focus,
+body .btn-danger:hover,
+body .btn-danger:focus,
+body .btn-success:hover,
+body .btn-success:focus,
+body a.btn:hover,
+body a.btn:focus {
+    border-color: #FF2A24 !important;
+    background: #FF2A24 !important;
+    color: #FFFFFF !important;
+}
+
+body input,
+body select,
+body textarea,
+body .form-control,
+body .form-select {
+    border-radius: 0 !important;
+    background: #121316 !important;
+    border: 1px solid #32363F !important;
+    color: #F5F5F7 !important;
+}
+
+body input:focus,
+body select:focus,
+body textarea:focus,
+body .form-control:focus,
+body .form-select:focus {
+    border-color: #D91E18 !important;
+    box-shadow: 0 0 0 1px #D91E18 !important;
+}

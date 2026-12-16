@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block titulo %} Catálogo de pianos {% endblock %}
+
+{% block contenido %}
+<div class="card">
+    <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-3">
+        <h4 class="card-title mb-0">Inventario de instrumentos</h4>
+        {% if user.is_staff %}
+        <a class="btn btn-primary" href="{% url 'crear' %}" role="button">Agregar nuevo piano</a>
+        {% endif %}
+    </div>
+
+    <div class="card-body">
+        <div class="piano-grid">
+            {% for piano in pianos %}
+            <article class="piano-card">
+                {% if piano.Imagen %}
+                    <img class="piano-image" src="{{ piano.Imagen.url }}" alt="{{ piano.Marca }} {{ piano.Modelo }}">
+                {% else %}
+                    <div class="piano-image d-flex align-items-center justify-content-center" role="img" aria-label="Sin imagen">Sin imagen disponible</div>
+                {% endif %}
+
+                <div class="piano-card-body">
+                    <p class="piano-id mb-2">ID: {{ piano.id }}</p>
+                    <h5 class="piano-brand mb-1">{{ piano.Marca }}</h5>
+                    <p class="mb-2">{{ piano.Modelo }}</p>
+                    {% if piano.precio %}
+                    <p class="piano-price mb-2">${{ piano.precio }}</p>
+                    {% endif %}
+                    <p class="small mb-0">{{ piano.descripcion }}</p>
+
+                    <div class="piano-actions">
+                        <form action="{% url 'comprar_piano' piano.id %}" method="POST">
+                            {% csrf_token %}
+                            <input type="number" name="cantidad" value="1" min="1" max="10" class="form-control form-control-sm text-center" required>
+                            <button type="submit" class="btn btn-primary btn-sm">Comprar</button>
+                        </form>
+                        {% if user.is_staff %}
+                            <a class="btn btn-sm" href="{% url 'editar' piano.id %}" role="button">Editar</a>
+                            <a class="btn btn-danger btn-sm" href="{% url 'eliminar' piano.id %}" role="button">Borrar</a>
+                        {% endif %}
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="card-footer">
+        Tienda de Pianos | Avenida Principal 123
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block titulo %} Compra realizada {% endblock %}
+
+{% block contenido %}
+
+<div class="container mt-5 text-center success-shell">
+    <div class="card p-4">
+        <h2 class="mb-3">Compra realizada con éxito</h2>
+        <p class="lead">Gracias por tu preferencia, <strong>{{ user.username }}</strong>.</p>
+        <hr>
+        <p>Objeto adquirido: <strong>{{ cantidad }}x {{ piano.Marca }} {{ piano.Modelo }}</strong></p>
+        <p>ID de transacción: #{{ venta.id }}</p>
+
+        <div class="mt-4">
+            <a href="{% url 'catalogo' %}" class="btn btn-primary">Volver al catálogo</a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,22 @@
+=====================================================
+PROYECTO: Tienda de Pianos
+EVALUACIÓN 2
+=====================================================
+
+1. CONTEXTO DE LA PROBLEMÁTICA Y LA EMPRESA
+La tienda de pianos "Melodías Maipú" es un comercio local dedicado a la venta e importación de instrumentos musicales de exhibición.
+Actualmente, la empresa maneja su inventario de forma manual o en planillas desorganizadas,
+lo que dificulta que los clientes o vendedores consulten el catálogo actualizado de forma rápida y moderna.
+
+2. REQUERIMIENTOS DEL SISTEMA
+- Requerimientos Funcionales:
+  1.- El sistema debe permitir visualizar un catálogo web con los pianos disponibles en exhibición.
+  2.- El administrador debe poder agregar nuevos pianos ingresando marca, modelo, imagen y descripción.
+  3.- El sistema debe permitir editar la información de los pianos existentes.
+  4.- El sistema debe permitir eliminar registros de pianos del inventario.
+- Requerimientos No Funcionales:
+  * La interfaz web debe ser responsiva y limpia, utilizando Bootstrap 5 y estilos CSS personalizados.
+  * La persistencia de datos debe realizarse en una base de datos relacional (MySQL).
+
+3. MOCKUPS
+*Dirígase a la carpeta "mockups" para visualizar el prototipo de las páginas

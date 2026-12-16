@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block titulo %} Iniciar sesión {% endblock %}
+
+{% block contenido %}
+
+<div class="container mt-5 auth-shell formulario-tienda">
+    <h2>Iniciar sesión</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Entrar</button>
+    </form>
+    <p class="mt-3">¿No tienes cuenta? <a href="{% url 'registro' %}">Regístrate aquí</a></p>
+</div>
+
+{% endblock %}

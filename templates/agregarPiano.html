@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block titulo %} Agregar nuevo piano {% endblock %}
+
+{% block contenido %}
+<div class="card formulario-tienda">
+    <div class="card-header">
+        <h4 class="card-title mb-0">Crear o editar piano</h4>
+    </div>
+    <div class="card-body">
+        <h5 class="card-title">Datos del instrumento</h5>
+
+        <form enctype="multipart/form-data" method="post">
+            {% csrf_token %}
+
+            {{ formulario.as_p }}
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+                <button type="submit" class="btn">Enviar información</button>
+                <a class="btn" href="{% url 'catalogo' %}" role="button">Cancelar</a>
+            </div>
+        </form>
+    </div>
+    <div class="card-footer">Datos del instrumento</div>
+</div>
+{% endblock %}
